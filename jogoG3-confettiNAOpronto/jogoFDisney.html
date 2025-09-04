@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>caça palavras </title>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+    <link id="css_principal" rel="stylesheet" href="styles/estilo.css">
+    <link id="css_box"rel="stylesheet" href="styles/box.css">
+    <link id="css_format" rel="stylesheet" href="styles/format.css">
+    <link id="css_modal" rel="stylesheet" href="styles/tentarmod.css">
+    <link rel="stylesheet" href="styles/responsividade2.css">
+
+    <script src="java/script.js"></script>
+    <script src="java/app.js"></script>
+    <script src="java/drag.js"></script>
+    <script src="java/placar.js"></script>
+    <script src="java/mudanca_de_cor.js" defer></script>
+
+</head>
+<body id="bod">
+    <nav id="menu">
+        <a class="box3" href="pag1.html">Voltar</a>
+        <a class="box3" href="index.html">Home</a>
+        <p id="placar">Pontuação:<span id="pontos">0</span></p>
+    </nav>
+    <br/><br/>
+    <div id="principal">
+      <div id="principal">
+      <div id="controlsContainer">
+        <div id="timer" class="box3">Tempo: <span  id="time">3:30</span> </div>
+        <button id="btnGerar">Gerar novo</button>
+    </div>
+      
+       <div id= "div1" class="facilMatriz">
+         <table id="grid">
+        <pre id="matriz"></pre>
+
+        <pre id="matriz" class="matriz"></pre>
+        <br/><br/>
+        </table>
+      </div>
+  
+
+     <br/>
+  
+
+    <section id="sec"> 
+        <h1 id="tit">Palavras</h1>
+        <div class="bpal">
+          <p id="pp">Mickey</p>
+        </div>
+        <br/><br/>
+        <div class="bpal">
+          <p id="pp">Minnie</p>
+        </div>
+        <br/><br/>
+        <div class="bpal">
+          <p id="pp">Cinderella</p>
+        </div>
+        <br/><br/>
+        <div class="bpal">
+          <p id="pp">Aurora</p>
+        </div>
+        <br/><br/>
+        <a class="box3 btn" href="jogoMDisney.html" onclick="zerarPontos();">Próximo</a>
+
+      </div>
+    </section>
+    <div id="timeoutModal" class="modal">
+      <div class="modal-content">
+        <img src="img/você-perde-o-carimbo-de-borracha-110063319.webp" alt="Tempo esgotado!" class="modal-image">
+        <h2>Tempo esgotado!</h2>
+        <div class="modal-buttons">
+          <button onclick="irParaMenu(); zerarPontos();">Voltar ao Menu</button>
+          <button onclick="tentarNovamente(); zerarPontos();">Tentar Novamente</button>
+          <button onclick="trocarTema(); zerarPontos();">Trocar Tema</button>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+    <!--Modal vencedor-->
+    <div class="modal-content">
+    <div id="fadee" class="hide"></div>
+            <div id="modal" class="hide">
+            <div class="modal-body">
+                <h2> PARABÉNS!!!</h2>
+                    <br/>
+                    <h2>Você venceu a partida e encontrou todas as palvras escondidas!
+                    <br/>
+                    Agora, está na hora de ir para um nível mais desafiador...<br/>
+                    Vamos lá?
+                    <br>
+                </h2>
+            </div>
+                <div class="modal-buttons">
+                <button onclick="irParaMenu()">Voltar ao Menu</button>
+                <button onclick="tentarNovamente()">Tentar Novamente</button>
+                <button id="proximo"><a href="jogoMDisney.html">Próximo nível</a></button>
+                </div>
+            </div>
+            </div>
+        </div>
+        <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
